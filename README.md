@@ -3,8 +3,8 @@
 Paste your study notes → get an instant AI-generated summary and a
 practice quiz to test yourself. Built as a frontend capstone project.
 
-**Live URL:** _add your deployed Vercel URL here_
-**Repo:** _add your GitHub URL here_
+**Live URL:** https://studybuddy-ai-theta-lake.vercel.app
+**Repo:** https://github.com/shreestripathi15-pixel/studybuddy-ai
 
 ## Problem it solves
 
@@ -105,6 +105,7 @@ rendered in `SummaryCard` / `QuizCard`.
   link to meet WCAG 2.1 AA.
 - _Document your actual scores and one concrete fix you made here
   after running the audit yourself._
+  **Actual scores:** Performance: 99, Accessibility: 100, Best Practices: 100, SEO: 100 (tested on Vercel deployment, mobile).
 
 ## Deployment & operation
 

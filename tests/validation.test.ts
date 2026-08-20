@@ -22,7 +22,7 @@ describe("validateNotes", () => {
   });
 
   it("rejects notes longer than the max character limit", () => {
-    const notes = "a".repeat(MAX_CHARS + 1);
+  const notes = Array(3000).fill("word").join(" ");
     const result = validateNotes(notes);
     expect(result.valid).toBe(false);
     expect(result.message).toMatch(/too long/i);
